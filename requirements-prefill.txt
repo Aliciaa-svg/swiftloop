@@ -1,0 +1,6 @@
+torch==2.7.1
+transformers==4.56.2
+lm_eval==0.4.9
+datasets>=3.6
+numpy>=2.0
+scipy>=1.13
